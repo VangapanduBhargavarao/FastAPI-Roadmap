@@ -1,0 +1,6 @@
+this is the text file for the reading the lines and words one after another.
+
+the one is the first line now i am writing second line here so we can  write the second line here.
+
+the third line here this one is the may be the last line we can do that for the purpose of the read the lines.Hi this is the new lineHi this is the new line
+Hi this is the new line
